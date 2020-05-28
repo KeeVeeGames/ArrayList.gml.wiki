@@ -76,13 +76,13 @@ Modifies the ArrayList, sorting it with the quicksort algorithm (strings sorted 
 Copies the contents of one ArrayList into another.
 
 **Parameters:**
-| Name   | Type        | Description                  |
-|--------|-------------|------------------------------|
-| source | `ArrayList` | ArrayList to be copied from. |
+| Name   | Type                            | Description                  |
+|--------|---------------------------------|------------------------------|
+| source | [`ArrayList`](#arraylist-class) | ArrayList to be copied from. |
 ## 
-### `clone()` 🠆 `ArrayList`
+### `clone()` 🠆 [`ArrayList`](#arraylist-class)
 Returns a shallow copy of this ArrayList.
 
 **Returns:**
   
-`ArrayList`
+[`ArrayList`](#arraylist-class)
