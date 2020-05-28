@@ -8,7 +8,7 @@ List struct build on top of an array.
 **Parameters:**
 | Name      | Type                        | Description                                     |
 |-----------|-----------------------------|-------------------------------------------------|
-| [array]   | [`*[]`](* "Any type array") | **Optional.** Array to make the ArrayList from. |
+| [array]   | [`*[]`](/ "Any type array") | **Optional.** Array to make the ArrayList from. |
 
 ## Members:
 
