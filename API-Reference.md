@@ -37,6 +37,16 @@ Removes the value at a specific position within the ArrayList.
 | pos  | `real` | Position of value to delete.|
 ## 
 
+### `insert(pos, value)`
+Adds the given value into the list at the given position, values after will be shifted.
+
+**Parameters:**
+| Name  | Type                | Description                                 |
+|-------|---------------------|---------------------------------------------|
+| pos   | `real`              | Position to add the value from 0 to size-1. |
+| value | [`*`](* "Any type") | Value to add to the list.                   |
+## 
+
 ### `size()` 🠆 `real`
 Returns the number of items in the ArrayList.
 
