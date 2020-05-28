@@ -27,6 +27,7 @@ Adds a new value to the ArrayList, will be added at the end.
 |----------|---------------------|-------------------------------------------------|
 | ...value | [`*`](* "Any type") | **Multiple.** Value(s) to add to the ArrayList. |
 ## 
+
 ### `remove(pos)`
 Removes the value at a specific position within the ArrayList.
 
@@ -35,6 +36,7 @@ Removes the value at a specific position within the ArrayList.
 |------|--------|-----------------------------|
 | pos  | `real` | Position of value to delete.|
 ## 
+
 ### `size()` 🠆 `real`
 Returns the number of items in the ArrayList.
 
@@ -42,6 +44,7 @@ Returns the number of items in the ArrayList.
 
 `real`
 ## 
+
 ### `find_index(value)` 🠆 `real`
 Checks the ArrayList for a value.
 
@@ -54,9 +57,11 @@ Checks the ArrayList for a value.
   
 `real` Index of value found in ArrayList, -1 if value doesn't exist.
 ## 
-### `clear(value)`
+
+### `clear()`
 Clears all data from the ArrayList making array size to 0.
 ## 
+
 ### `is_empty()` 🠆 `bool`
 Checks the ArrayList to see if it is empty.
 
@@ -64,6 +69,7 @@ Checks the ArrayList to see if it is empty.
   
 `bool`
 ## 
+
 ### `sort(ascending)`
 Modifies the ArrayList, sorting it with the quicksort algorithm (strings sorted alphabetically).
 
@@ -72,6 +78,15 @@ Modifies the ArrayList, sorting it with the quicksort algorithm (strings sorted 
 |-----------|--------|----------------------------------------------------------------------------|
 | ascending | `bool` | Whether the values should be ascending (true) or descending (false) order. |
 ## 
+
+### `shuffle()`
+Reorders all the values into random positions.
+## 
+
+### `reverse()`
+Reverses the order of the elements in the ArrayList.
+## 
+
 ### `copy(source)`
 Copies the contents of one ArrayList into another.
 
@@ -80,6 +95,7 @@ Copies the contents of one ArrayList into another.
 |--------|---------------------------------|------------------------------|
 | source | [`ArrayList`](#arraylist-class) | ArrayList to be copied from. |
 ## 
+
 ### `clone()` 🠆 [`ArrayList`](#arraylist-class)
 Returns a shallow copy of this ArrayList.
 
