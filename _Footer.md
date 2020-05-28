@@ -1,3 +1,4 @@
+# API Reference
 - [ArrayList Class](https://github.com/KeeVeeGames/ArrayList.gml/wiki/API-Reference#arraylist-class)
   * [Constructor](https://github.com/KeeVeeGames/ArrayList.gml/wiki/API-Reference#constructor)
   * [Members:](https://github.com/KeeVeeGames/ArrayList.gml/wiki/API-Reference#members)
