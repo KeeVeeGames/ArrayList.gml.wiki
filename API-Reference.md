@@ -6,16 +6,16 @@
 List struct build on top of an array.
 
 **Parameters:**
-| Name      | Type                        | Description                                     |
-|-----------|-----------------------------|-------------------------------------------------|
-| [array]   | [`*[]`](# "Any type array") | **Optional.** Array to make the ArrayList from. |
+| Name      | Type                         | Description                                     |
+|-----------|------------------------------|-------------------------------------------------|
+| [array]   | [`*[]`](#! "Any type array") | **Optional.** Array to make the ArrayList from. |
 
 ## Members:
 
-### `array` : [`*[]`](# "Any type array")
+### `array` : [`*[]`](#! "Any type array")
 Can be used with an accessor or as a reference, points to the same array for full lifecycle.
 
-Type: [`*[]`](* "Any type array")
+Type: [`*[]`](#! "Any type array")
 
 ## Methods:
 
@@ -23,9 +23,9 @@ Type: [`*[]`](* "Any type array")
 Adds a new value to the ArrayList, will be added at the end.
 
 **Parameters:**
-| Name     | Type                | Description                                     |
-|----------|---------------------|-------------------------------------------------|
-| ...value | [`*`](# "Any type") | **Multiple.** Value(s) to add to the ArrayList. |
+| Name     | Type                 | Description                                     |
+|----------|----------------------|-------------------------------------------------|
+| ...value | [`*`](#! "Any type") | **Multiple.** Value(s) to add to the ArrayList. |
 ## 
 
 ### `remove(pos)`
@@ -41,10 +41,10 @@ Removes the value at a specific position within the ArrayList.
 Adds the given value into the list at the given position, values after will be shifted.
 
 **Parameters:**
-| Name  | Type                | Description                                 |
-|-------|---------------------|---------------------------------------------|
-| pos   | `real`              | Position to add the value from 0 to size-1. |
-| value | [`*`](# "Any type") | Value to add to the list.                   |
+| Name  | Type                 | Description                                 |
+|-------|----------------------|---------------------------------------------|
+| pos   | `real`               | Position to add the value from 0 to size-1. |
+| value | [`*`](#! "Any type") | Value to add to the list.                   |
 ## 
 
 ### `size()` 🠆 `real`
@@ -59,9 +59,9 @@ Returns the number of items in the ArrayList.
 Checks the ArrayList for a value.
 
 **Parameters:**
-| Name  | Type                | Description    |
-|-------|---------------------|----------------|
-| value | [`*`](# "Any type") | Value to find. |
+| Name  | Type                 | Description    |
+|-------|----------------------|----------------|
+| value | [`*`](#! "Any type") | Value to find. |
 
 **Returns:**
   
