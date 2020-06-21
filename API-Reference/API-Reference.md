@@ -47,7 +47,7 @@ Adds the given value into the list at the given position, values after will be s
 | value | [`*`](#! "Any type") | Value to add to the list.                   |
 ## 
 
-### `size()` 🠆 `real`
+### `size()` ➞ `real`
 Returns the number of items in the ArrayList.
 
 **Returns:**
@@ -55,7 +55,7 @@ Returns the number of items in the ArrayList.
 `real`
 ## 
 
-### `find_index(value)` 🠆 `real`
+### `find_index(value)` ➞ `real`
 Checks the ArrayList for a value.
 
 **Parameters:**
@@ -72,7 +72,7 @@ Checks the ArrayList for a value.
 Clears all data from the ArrayList making array size to 0.
 ## 
 
-### `is_empty()` 🠆 `bool`
+### `is_empty()` ➞ `bool`
 Checks the ArrayList to see if it is empty.
 
 **Returns:**
@@ -87,6 +87,16 @@ Modifies the ArrayList, sorting it with the quicksort algorithm (strings sorted 
 | Name      | Type   | Description                                                                |
 |-----------|--------|----------------------------------------------------------------------------|
 | ascending | `bool` | Whether the values should be ascending (true) or descending (false) order. |
+## 
+
+### `swap(pos1, pos2)`
+Swaps the values in pos1 and pos2.
+
+**Parameters:**
+| Name | Type   | Description                                       |
+|------|--------|---------------------------------------------------|
+| pos1 | `real` | Position of value to swap with the value of pos2. |
+| pos2 | `real` | Position of value to swap with the value of pos1. |
 ## 
 
 ### `shuffle()`
@@ -106,7 +116,7 @@ Copies the contents of one ArrayList into another.
 | source | [`ArrayList`](#arraylist-class) | ArrayList to be copied from. |
 ## 
 
-### `clone()` 🠆 [`ArrayList`](#arraylist-class)
+### `clone()` ➞ [`ArrayList`](#arraylist-class)
 Returns a shallow copy of this ArrayList.
 
 **Returns:**
