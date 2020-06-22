@@ -15,7 +15,7 @@ List struct build on top of an array.
 ### `array` : [`*[]`](#! "Any type array")
 Can be used with an accessor or as a reference, points to the same array for full lifecycle.
 
-Type: [`*[]`](#! "Any type array")
+**Type:** [`*[]`](#! "Any type array")
 
 ## Methods:
 
@@ -50,9 +50,7 @@ Adds the given value into the list at the given position, values after will be s
 ### `size()` ➞ `real`
 Returns the number of items in the ArrayList.
 
-**Returns:**
-
-`real`
+**Returns:** `real`
 ## 
 
 ### `find_index(value)` ➞ `real`
@@ -63,9 +61,8 @@ Checks the ArrayList for a value.
 |-------|----------------------|----------------|
 | value | [`*`](#! "Any type") | Value to find. |
 
-**Returns:**
-  
-`real` Index of value found in ArrayList, -1 if value doesn't exist.
+**Returns:** `real`  
+Index of value found in ArrayList, -1 if value doesn't exist.
 ## 
 
 ### `clear()`
@@ -75,9 +72,7 @@ Clears all data from the ArrayList making array size to 0.
 ### `is_empty()` ➞ `bool`
 Checks the ArrayList to see if it is empty.
 
-**Returns:**
-  
-`bool`
+**Returns:** `bool`
 ## 
 
 ### `sort(ascending)`
@@ -119,6 +114,4 @@ Copies the contents of one ArrayList into another.
 ### `clone()` ➞ [`ArrayList`](#arraylist-class)
 Returns a shallow copy of this ArrayList.
 
-**Returns:**
-  
-[`ArrayList`](#arraylist-class)
+**Returns:** [`ArrayList`](#arraylist-class)
