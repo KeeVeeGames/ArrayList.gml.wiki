@@ -2,7 +2,7 @@
 
 ## Constructor:
 
-### `new ArrayList([array])`
+### `new ArrayList⁠(⁠[⁠array⁠]⁠)`
 List struct build on top of an array.
 
 **Parameters:**
